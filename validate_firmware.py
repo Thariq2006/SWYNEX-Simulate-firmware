@@ -6,7 +6,7 @@ tests = [
     ("TC03", 50, 50, "NORMAL")
 ]
 
-with open("validation/validation_results.csv", "w", newline="") as file:
+with open("validation_results.csv", "w", newline="") as file:
     writer = csv.writer(file)
 
     writer.writerow([
