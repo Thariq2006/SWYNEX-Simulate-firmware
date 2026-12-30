@@ -1,8 +1,8 @@
 import csv
 import os
 
-INPUT_FILE = "input/practice-data.csv"
-OUTPUT_FILE = "output/simulated_output.csv"
+INPUT_FILE = "practice-data.csv"
+OUTPUT_FILE = "simulated_output.csv"
 
 
 def simulate_firmware():
