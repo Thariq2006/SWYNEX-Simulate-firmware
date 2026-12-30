@@ -36,7 +36,7 @@ Three test cases were considered:
 ### How to Run
 Run the following command in VS Code terminal:
 
-`py src/simulator.py`
+`py simulator.py`
 
 ### Output
-The simulator generates `output/simulated_output.csv`.
+The simulator generates `simulated_output.csv`.
